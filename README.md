@@ -18,7 +18,7 @@
  <!--START_SECTION:waka-->
 
 ```rust
-From: 20 March 2025 - To: 31 December 2026
+From: 20 March 2025 - To: 01 January 2027
 
 Total Time: 1,622 hrs 19 mins
 
